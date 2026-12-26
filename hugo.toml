@@ -26,10 +26,6 @@ defaultContentLanguage = 'zh-CN'
                     <!-- 360验证 -->
                     <meta name="360-site-verification" content="f035df54f8608e06f8c1544f32b91670" />
                 '''
-                body_end = '''
-                    <!-- Knocket -->
-                    <script src="https://trtc.io/knocket-sdk/sdk.js?identifier=73fa42c45a1b9354f5&v=1792129422715" async></script>
-                '''
 
 # Hugo 默认顺序是 lastmod = [':git', 'lastmod', ...]，也就是 git 提交时间优先于 frontmatter 里
 # 手写的 lastmod。本站老文章的 lastmod 是分批手写维护的真实更新日期，若沿用默认顺序，
